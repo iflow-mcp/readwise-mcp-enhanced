@@ -1,5 +1,5 @@
 {
-  "name": "readwise-mcp-enhanced",
+  "name": "@iflow-mcp/readwise-mcp-enhanced",
   "version": "1.0.1",
   "description": "Enhanced MCP server unifying Readwise Reader + Highlights with AI-powered text processing and context optimization",
   "main": "dist/index.js",
